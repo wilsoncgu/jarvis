@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth *)",
+      "PowerShell(winget install --id GitHub.cli --silent 2>&1)",
+      "PowerShell($env:PATH += \";C:\\\\Program Files\\\\GitHub CLI\"; gh --version; Write-Host \"---\"; gh auth status 2>&1)"
+    ]
+  }
+}
